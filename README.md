@@ -12,7 +12,7 @@
 
 * Cybersecurity Engineer — Red Teaming · VAPT · Bug bounty
 * Based in Ahmedabad, India
-* Cybersecurity Engineer Intern at Inventyv Software Services
+* Junior Cybersecurity Engineer at Inventyv Software Services
 * B.Tech IT Graduate from BVM Engineering College
 * I write at [networkshard.com](https://networkshard.com).
 
@@ -25,7 +25,7 @@
 
 ## Work
 
-* **Inventyv Software Services** — Cybersecurity Engineer Intern (Dec 2025 – present). Red team ops, VAPT, security assessments.
+* **Inventyv Software Services** — Junior Cybersecurity Engineer (Dec 2025 – present). Red team ops, VAPT, security assessments.
 * **Hacker4Help** — VAPT Intern (Jun 2025 – Jul 2025). Vulnerability assessment and penetration testing.
 
 ## Profile Views
